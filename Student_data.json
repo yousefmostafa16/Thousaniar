@@ -1,0 +1,77 @@
+{
+    "students": [
+        {
+            "name": "malak",
+            "id": 2025,
+            "phone": 657653,
+            "points": 283,
+            "skills": [
+                "Python",
+                "data",
+                "python"
+            ],
+            "level": 1,
+            "badges": "bronze rank",
+            "bages": "unranked"
+        },
+        {
+            "name": "mal",
+            "id": 2026,
+            "phone": 657658,
+            "points": 100,
+            "skills": [
+                "Python",
+                "hhh"
+            ],
+            "level": 0,
+            "badges": "plastic rank",
+            "bages": "unranked"
+        },
+        {
+            "name": "Yousef",
+            "id": 202511071,
+            "phone": "010125468424",
+            "points": 1005,
+            "skills": [
+                "",
+                "Math"
+            ],
+            "level": 3,
+            "bages": "unranked",
+            "badges": "diamond rank"
+        },
+        {
+            "name": "Yousef Mahmoud",
+            "id": 202511072,
+            "phone": "",
+            "points": 0,
+            "skills": [
+                ""
+            ],
+            "level": "no level",
+            "bages": "unranked"
+        },
+        {
+            "name": "Adel Elwan ",
+            "id": 202505190,
+            "phone": "01024664665",
+            "points": 0,
+            "skills": [
+                ""
+            ],
+            "level": "no level",
+            "bages": "unranked"
+        },
+        {
+            "name": "Alaa Essam ",
+            "id": 202500833,
+            "phone": "",
+            "points": 0,
+            "skills": [
+                ""
+            ],
+            "level": "no level",
+            "bages": "unranked"
+        }
+    ]
+}
